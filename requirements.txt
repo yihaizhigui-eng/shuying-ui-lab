@@ -1,0 +1,9 @@
+# 可选的 Python 媒体处理环境，Node 界面本身无需这些依赖。
+Pillow>=10
+numpy>=1.26,<3
+opencv-python>=4.9
+certifi>=2024.2.2
+pydantic>=2,<3
+rapidfuzz>=3
+pypinyin>=0.51
+scenedetect>=0.6,<0.7

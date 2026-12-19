@@ -1,0 +1,15 @@
+{
+  "name": "shuying-ui-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "述影新 UI 2，本机创作工作区",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check app.js",
+    "test": "node --test tests/community.test.cjs"
+  }
+}
